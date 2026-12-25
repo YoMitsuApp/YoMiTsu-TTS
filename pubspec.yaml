@@ -1,0 +1,17 @@
+name: yomitsu_tts
+description: "Cross-platform device TTS wrapper for YoMiTsu with system voice enumeration, rate/pitch control, Linux speech-dispatcher/espeak fallback, paragraph sync & seamless chapter auto-advance."
+version: 1.0.0
+homepage: https://github.com/YoMitsuApp/YoMiTsu-TTS
+
+environment:
+  sdk: ^3.5.0
+  flutter: ">=3.24.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_tts: ^4.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
